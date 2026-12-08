@@ -1,4 +1,4 @@
-const CACHE = "send-to-ioa-v1";
+const CACHE = "send-to-ioa-v2";
 const SHELL = [
   "/send-to-ioa/",
   "/send-to-ioa/index.html",

@@ -27,6 +27,10 @@
           <textarea id="note" name="note" maxlength="1000" placeholder="For example: could this reduce asset-processing time?"></textarea>
           <label for="target-project">Target project · optional</label>
           <input id="target-project" name="targetProject" maxlength="120" placeholder="Game Studio, AI Organise Assistant, or leave unknown">
+          <label class="scope-option" for="review-channel">
+            <input id="review-channel" name="reviewChannel" type="checkbox" checked>
+            <span><strong>Review this creator's recent public posts</strong><small>IOA will look for related useful ideas, up to 20 accessible posts. Private or login-restricted material is excluded.</small></span>
+          </label>
           <button type="submit">Continue securely to GitHub</button>
           <div id="message" class="message" role="alert" aria-live="polite"></div>
         </form>

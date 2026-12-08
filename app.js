@@ -31,13 +31,14 @@ function setSourceSummary(url) {
   hostname.textContent = new URL(url).hostname.replace(/^www\./, "");
 }
 
-function issueBody(url, note, targetProject) {
+function issueBody(url, note, targetProject, reviewChannel) {
   return [
     "## Mobile research lead",
     "",
     `- **Original URL:** ${url}`,
     `- **Captured at:** ${new Date().toISOString()}`,
     `- **Target project:** ${targetProject || "unknown"}`,
+    `- **Review scope:** ${reviewChannel ? "Shared link plus up to 20 recent publicly accessible posts from the same creator" : "Shared link only"}`,
     "- **Source:** Android share target",
     "- **Status:** NEW",
     "",
@@ -59,6 +60,7 @@ const form = document.querySelector("#capture-form");
 const urlInput = document.querySelector("#url");
 const noteInput = document.querySelector("#note");
 const projectInput = document.querySelector("#target-project");
+const reviewChannelInput = document.querySelector("#review-channel");
 const message = document.querySelector("#message");
 
 urlInput.value = currentSharedUrl();
@@ -78,7 +80,7 @@ form.addEventListener("submit", (event) => {
   const hostname = new URL(url).hostname.replace(/^www\./, "");
   const issue = new URL(ISSUE_ENDPOINT);
   issue.searchParams.set("title", `[Mobile lead] ${hostname}`);
-  issue.searchParams.set("body", issueBody(url, noteInput.value.trim(), projectInput.value.trim()));
+  issue.searchParams.set("body", issueBody(url, noteInput.value.trim(), projectInput.value.trim(), reviewChannelInput.checked));
   issue.searchParams.set("labels", "inbox/mobile,status/new");
   location.assign(issue.href);
 });

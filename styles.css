@@ -133,6 +133,39 @@ textarea:focus {
   box-shadow: 0 0 0 .22rem #3478f620;
 }
 
+.scope-option {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  margin: 1rem 0 0;
+  border: 1px solid #d5deed;
+  border-radius: 1rem;
+  background: #f7faff;
+  padding: .85rem;
+  cursor: pointer;
+}
+
+.scope-option input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: .15rem 0 0;
+  accent-color: #101b35;
+  flex: 0 0 auto;
+}
+
+.scope-option strong,
+.scope-option small {
+  display: block;
+}
+
+.scope-option small {
+  margin-top: .2rem;
+  color: #647087;
+  font-size: .82rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 button {
   width: 100%;
   margin-top: 1.15rem;
