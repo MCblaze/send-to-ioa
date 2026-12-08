@@ -1,0 +1,28 @@
+{
+  "name": "Send to IOA",
+  "short_name": "Send to IOA",
+  "description": "Send research links from Android to the AI Organise Assistant inbox.",
+  "id": "/send-to-ioa/",
+  "start_url": "/send-to-ioa/",
+  "scope": "/send-to-ioa/",
+  "display": "standalone",
+  "background_color": "#edf2fb",
+  "theme_color": "#101b35",
+  "icons": [
+    {
+      "src": "/send-to-ioa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "/send-to-ioa/share.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
