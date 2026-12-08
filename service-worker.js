@@ -6,7 +6,9 @@ const SHELL = [
   "/send-to-ioa/styles.css",
   "/send-to-ioa/app.js",
   "/send-to-ioa/manifest.webmanifest",
-  "/send-to-ioa/icon.svg"
+  "/send-to-ioa/icon.svg",
+  "/send-to-ioa/icon-192.png",
+  "/send-to-ioa/icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
